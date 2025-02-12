@@ -9,7 +9,7 @@ Common tags used by all statistics meters:
 
 ## Epam.Kafka.Statistics
 
-Measurements:
+Instruments:
 
 * `epam_kafka_stats_trx_msgs`- Number of messages consumed or produced.
 * `epam_kafka_stats_trx` - Number of requests transmitted or received.
@@ -18,14 +18,14 @@ Measurements:
 
 ## Epam.Kafka.Statistics.Eos
 
-Measurements:
+Instruments:
 
 * `epam_kafka_stats_eos_txn_state`- Transaction state (https://github.com/epam/epam-kafka/blob/main/src/Epam.Kafka/Stats/Eos/TransactionalProducerState.cs).
 * `epam_kafka_stats_eos_idemp_state` - Idempotent state (https://github.com/epam/epam-kafka/blob/main/src/Epam.Kafka/Stats/Eos/IdempotentProducerIdState.cs).
 
 ## Epam.Kafka.Statistics.ConsumerGroup
 
-Measurements:
+Instruments:
 
 * `epam_kafka_stats_cg_state` - Consumer group handler state (https://github.com/epam/epam-kafka/blob/main/src/Epam.Kafka/Stats/Group/GroupState.cs).
 * `epam_kafka_stats_cg_join_state` - Consumer group handler join state (https://github.com/epam/epam-kafka/blob/main/src/Epam.Kafka/Stats/Group/GroupJoinState.cs).
@@ -42,7 +42,7 @@ Additional tags:
 * `Topic` - Topic name
 * `Partition ` - Partition value
 
-Measurements:
+Instruments:
 
 * `epam_kafka_stats_tp_fetch_state` - Consumer fetch state (https://github.com/epam/epam-kafka/blob/main/src/Epam.Kafka/Stats/Topic/PartitionFetchState.cs).
 * `epam_kafka_stats_tp_lag` - Consumer lag.

@@ -14,6 +14,7 @@ Measurements:
 * `epam_kafka_stats_trx_msgs`- Number of messages consumed or produced.
 * `epam_kafka_stats_trx` - Number of requests transmitted or received.
 * `epam_kafka_stats_age` - Time since this client instance was created (seconds).
+* `epam_kafka_stats_lag` - Sum of known lags for desired topic partitions.
 
 ## Epam.Kafka.Statistics.Eos
 
